@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="4" passed="4" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-07-13T10:41:28 IST" name="Surefire suite" finished-at="2026-07-13T10:41:29 IST" duration-ms="440">
+    <groups>
+    </groups>
+    <test started-at="2026-07-13T10:41:28 IST" name="Surefire test" finished-at="2026-07-13T10:41:29 IST" duration-ms="440">
+      <class name="practice.TestNGPractice">
+        <test-method signature="meme()[pri:-3, instance:practice.TestNGPractice@1f0f1111]" started-at="2026-07-13T10:41:29 IST" name="meme" finished-at="2026-07-13T10:41:29 IST" duration-ms="18" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- meme -->
+        <test-method signature="watch()[pri:0, instance:practice.TestNGPractice@1f0f1111]" started-at="2026-07-13T10:41:29 IST" name="watch" finished-at="2026-07-13T10:41:29 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- watch -->
+        <test-method signature="play()[pri:1, instance:practice.TestNGPractice@1f0f1111]" started-at="2026-07-13T10:41:29 IST" name="play" finished-at="2026-07-13T10:41:29 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- play -->
+        <test-method signature="eat()[pri:3, instance:practice.TestNGPractice@1f0f1111]" started-at="2026-07-13T10:41:29 IST" name="eat" finished-at="2026-07-13T10:41:29 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- eat -->
+      </class> <!-- practice.TestNGPractice -->
+    </test> <!-- Surefire test -->
+  </suite> <!-- Surefire suite -->
+</testng-results>
